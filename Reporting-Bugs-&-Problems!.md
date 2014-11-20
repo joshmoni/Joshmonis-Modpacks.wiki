@@ -1,4 +1,4 @@
-# If you've encounter problems of any sort with the pack please report them on this page. However, before reporting please make sure you have the following:
+### # If you've encounter problems of any sort with the pack please report them on this page. However, before reporting please make sure you have the following:
 
 1. Make sure no one else has asked your question, as theirs has probably been answered and may help you too.
 
