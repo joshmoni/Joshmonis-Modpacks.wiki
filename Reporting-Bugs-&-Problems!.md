@@ -11,3 +11,6 @@
 5. Do not submit a report more then once, I will most definitely reply!
 
 Once you've done all this report the problem along with a satisfactory title [HERE](https://github.com/joshmoni/Jurassic-Future-Modpack/issues/new)
+
+
+# Common Solved Problems
