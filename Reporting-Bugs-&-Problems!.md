@@ -1,6 +1,6 @@
 ### If you've encounter problems of any sort with the pack please report them on this page. However, before reporting please make sure you have the following:
 
-1. Make sure no one else has asked your question, as theirs has probably been answered and may help you too.
+1. Make sure no one else has asked your question, as theirs has probably been answered and may help you too. Why not check the common question below for answers, if not, then check [HERE](https://github.com/joshmoni/Jurassic-Future-Modpack/issues).
 
 2. Check your crash report folder, found under the modpack folder in your .technic folder. If you have any crash reports, send them. However, the most recent one is probably the only one you need to give me.
 
@@ -14,3 +14,9 @@ Once you've done all this report the problem along with a satisfactory title [HE
 
 
 # Common Solved Problems
+
+#1
+
+#2
+
+#3
