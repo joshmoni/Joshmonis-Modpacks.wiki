@@ -1,4 +1,4 @@
-![](http://cdn.technicpack.net/platform/pack-logos/156638.png?1416440345)
+
 
 [Report A Problem](https://github.com/joshmoni/Jurassic-Future-Modpack/issues)
 
