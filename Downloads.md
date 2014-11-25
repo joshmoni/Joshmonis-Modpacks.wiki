@@ -1,1 +1,27 @@
 ### Jurassic Future Sphax (64x64)
+Please do not ask for help running texture packs, if it works, good, if it doesn't, then bad luck! There's nothing I can physically do to help. All I can suggest is that you allocate more then 4gb of RAM and try adding it with the lowest settings. Any issue reports around texture packs will be ignored.
+
+Download Here - [Sphax 64x64](http://www.mediafire.com/download/hr3bvhiy34nd03v/JMJP+5.0.3%2B+64x64+%231.zip#1.zip) *Version 1 (Last Updated 25th November 2014)
+
+Older version
+(none yet)
+
+
+### Jurassic Future Server Files
+Please do not ask for help running servers. Theres so much that can go wrong that its near impossible to help. The servers do require you to port-forward and also a little bit of knowledge in server hosting. I wish you luck and hope you enjoy, if you cant get the server running you can always join the public one or rent one from me. Any issue reports around texture packs will be ignored.
+
+Download Here - Server Files *5.1.1 (Last Updated 25th November 2014)
+
+Older version
+(none yet)
+
+
+
+### Jurassic Future Old Modpack Files
+The only reason you'll really be downloading these are if you're running a server and don't/can't update the main pack. They're simple to replace. Firstly go into your roaming (%appdata%) folder and open the .technic folder. Then open the modpack folder (might be under 'yogcraft') and remove EVERYTHING. Lastly, all you need to is drag everything from your downloaded RAR file into the modpack folder and then launch it as usual, however, you'll need to click 'NO' to the update. I am happy to help if you cannot get this to work.
+
+
+Download Here - Coming Soon (Last Updated 25th November 2014)
+
+Older version
+(none yet)
