@@ -1,7 +1,7 @@
 ### Jurassic Future - Sphax (64x64)
 Please do not ask for help running texture packs, if it works, good, if it doesn't, then bad luck! There's nothing I can physically do to help. All I can suggest is that you allocate more then 4gb of RAM and try adding it with the lowest settings. Any issue reports around texture packs will be ignored.
 
-Download Here - [Sphax 64x64](http://www.mediafire.com/download/hr3bvhiy34nd03v/JMJP+5.0.3%2B+64x64+%231.zip#1.zip) *Version 1 (Last Updated 25th November 2014)
+Download Here - [Sphax 64x64](http://www.mediafire.com/download/kesvpaqliaa0yc0/Jurassic+Furture+Sphax+5.0.3%2B+64x64+%231.zip#1.zip)
 
 Older version
 (none yet)
