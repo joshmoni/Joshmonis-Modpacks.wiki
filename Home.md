@@ -1,5 +1,3 @@
-
-
 [Report A Problem](https://github.com/joshmoni/Jurassic-Future-Modpack/issues)
 
 [Detailed Mods List](https://github.com/joshmoni/Jurassic-Future-Modpack/wiki/Detailed-Mods-List!)
