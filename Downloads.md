@@ -2,7 +2,7 @@
 Please do not ask for help running texture packs, if it works, good, if it doesn't, then bad luck! There's nothing I can physically do to help. All I can suggest is that you allocate more then 4gb of RAM and try adding it with the lowest settings. Any issue reports around texture packs will be ignored.
 
 Download Here - [Jurrasic Future 64x64](https://www.mediafire.com/?yngf3pdh74uvufg) (Last Updated 26th November 2014)
-Download Here - Middle-Earth RPG 64x64 (Last Updated 9th December 2014)
+Download Here - [Middle-Earth RPG](http://www.mediafire.com/download/qa1a7d74iv4spk3/MME-Sphax_1.0.0+_(64x64).zip) (Last Updated 9th December 2014)
 
 Older version
 (none yet)
