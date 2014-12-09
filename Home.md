@@ -2,7 +2,7 @@
 
 ### [Modpacks Detailed  Mods List](https://github.com/joshmoni/Jurassic-Future-Modpack/wiki/Detailed-Mods-List!)
 
-### [Modpacks Page](http://www.technicpack.net/modpack/details/yogcraft-147-yogscast-pack.156638)
+### [Modpacks Page](http://www.technicpack.net/user/view/274052)
 
 ### [Sphax](https://github.com/joshmoni/Jurassic-Future-Modpack/wiki/Downloads)
 
