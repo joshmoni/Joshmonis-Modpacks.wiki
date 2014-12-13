@@ -1,9 +1,9 @@
 ### All Modpacks - Sphax (64x64)
 Please do not ask for help running texture packs, if it works, good, if it doesn't, then bad luck! There's nothing I can physically do to help. All I can suggest is that you allocate more then 4gb of RAM and try adding it with the lowest settings. Any issue reports around texture packs will be ignored.
 
-Download Here - [Jurrasic Future 64x64](https://www.mediafire.com/?yngf3pdh74uvufg) (Last Updated 26th November 2014)
+Download Here - [Jurrasic Future 64x64](https://www.mediafire.com/?yngf3pdh74uvufg) (LU 26th November)
 
-Download Here - [Middle-Earth RPG](http://www.mediafire.com/download/qa1a7d74iv4spk3/MME-Sphax_1.0.0+_(64x64).zip) (Last Updated 9th December 2014)
+Download Here - [Middle-Earth RPG](http://www.mediafire.com/download/qa1a7d74iv4spk3/MME-Sphax_1.0.0+_(64x64).zip) (LU 9th December)
 
 Older version
 (none yet)
@@ -12,11 +12,9 @@ Older version
 ### All Modpacks - Server Files
 Please do not ask for help running servers. Theres so much that can go wrong that its near impossible to help. The servers do require you to port-forward and also a little bit of knowledge in server hosting. I wish you luck and hope you enjoy, if you cant get the server running you can always join the public one or rent one from me. Any issue reports around texture packs will be ignored.
 
-Download Here - Juassic Future *5.1.1 (Last Updated 13th December 2014)
-(Password - EGKKK3FTY0)
+Download Here - Juassic Future *5.1.1 (LU 13th December)(Pass- EGKKK3FTY0)
 
-Download Here - Middle-Earth RPG *5.1.1 (Last Updated 13th December 2014)
-(Password - JSHPPQPXP0)
+Download Here - Middle-Earth RPG *5.1.1 (LU 13th December)(Pass- JSHPPQPXP0)
 
 Older version
 (none yet)
