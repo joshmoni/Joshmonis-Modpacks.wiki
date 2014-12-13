@@ -12,9 +12,11 @@ Older version
 ### All Modpacks - Server Files
 Please do not ask for help running servers. Theres so much that can go wrong that its near impossible to help. The servers do require you to port-forward and also a little bit of knowledge in server hosting. I wish you luck and hope you enjoy, if you cant get the server running you can always join the public one or rent one from me. Any issue reports around texture packs will be ignored.
 
-Download Here - Juassic Future *5.1.1 (Last Updated 13th December 2014) (Password - EGKKK3FTY0)
+Download Here - Juassic Future *5.1.1 (Last Updated 13th December 2014) 
+(Password - EGKKK3FTY0)
 
-Download Here - Middle-Earth RPG *5.1.1 (Last Updated 13th December 2014) (Password - JSHPPQPXP0)
+Download Here - Middle-Earth RPG *5.1.1 (Last Updated 13th December 2014) 
+(Password - JSHPPQPXP0)
 
 Older version
 (none yet)
