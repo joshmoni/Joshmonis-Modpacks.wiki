@@ -3,7 +3,7 @@ Please do not ask for help running texture packs, if it works, good, if it doesn
 
 Download Here - [Jurrasic Future 64x64](https://www.mediafire.com/?yngf3pdh74uvufg) (LU 26th November)
 
-Download Here - [Middle-Earth RPG](http://www.mediafire.com/download/qa1a7d74iv4spk3/MME-Sphax_1.0.0+_(64x64).zip) (LU 9th December)
+Download Here - [[Middle-Earth RPG]](http://www.mediafire.com/download/i9kudcqzfu4ppf9/MME-Sphax_1.0.1+_(64x64).zip) (LU 9th December)
 
 Older version
 (none yet)
