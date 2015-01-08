@@ -1,4 +1,4 @@
-17:11 - 8/01/2015
+# 17:11 - 8/01/2015
 Ok, so some of my active minecrafts will have noticed my server has been offline for the last few days. There's obviously reasons for this. Firstly, the reason the server has been down is because of the copouse ammounts or crashes! I'm looking into it and its taken me about 30 hours to go through each and every mod on the server and try to find what mod is causing it, and what do you know? The very last mod, not even joking, was causing the crashes. This mod is... You're all going to hate this, is 'The Lord Of The Rings' mod...
 
 So what's the problem? - Well, on the mods forum, it does state that if using the mod on a 'MCPC+' server, you might experience problems. I didnt expect these problems to be so viscous and impossible to fix. For some unknown reason, there's chunks in Middle-Earth that are randomly becoming corrupt. I dont know why or how, all i know is that its not being caused by any other mod. Just LOTR.
