@@ -5,17 +5,17 @@ So what's the problem? - Well, on the mods forum, it does state that if using th
 
 So what's the plan? - This is where you guys come in (if anyone reads this page). Firstly, it's going to take some time to do all of this... There's a few options we can take. Please E-mail me 'josh.m25@hotmail.co.uk' with the option you want and why you would choose it.
 
-1. So the reason the server is crashing is because its running MCPC+. MCPC+ allows minecraft to run mods and plugins - plugins help the server run nicely on big multiplayer, so like the /spawn /home /tpa ect. are all plugins. Oh and the protecting land too. So the server will work smoothly if we move to Vanilla Forge, which is the same as the server you've been playing on, but without the plugins. So we could move to that.
+ 1. So the reason the server is crashing is because its running MCPC+. MCPC+ allows minecraft to run mods and plugins - plugins help the server run nicely on big multiplayer, so like the /spawn /home /tpa ect. are all plugins. Oh and the protecting land too. So the server will work smoothly if we move to Vanilla Forge, which is the same as the server you've been playing on, but without the plugins. So we could move to that.
 
-1. A. As of option 1, if we move to Vanilla Forge, how will we go about it? Do we open one big server and expect everyone not to grief?
+ 1a. A. As of option 1, if we move to Vanilla Forge, how will we go about it? Do we open one big server and expect everyone not to grief?
 
-1. B. Open 2 servers, one donator only, one not.
+ 1b. Open 2 servers, one donator only, one not.
 
 As of this point we are still looking for a kind of mod that will act as a land claiming system. No luck so far. But land claiming is the most important part of this whole mishap.
 
-2. Downgrade the modpack to 1.6.4. This may work, but there will still be problems, and we wont be able to keep the current work.
+ 2. Downgrade the modpack to 1.6.4. This may work, but there will still be problems, and we wont be able to keep the current work.
 
-3. We re-open the server and where the corrupt chunks are, make them so no one can enter the area. The corrupted chunks are only going to get more and more frequent however.
+ 3. We re-open the server and where the corrupt chunks are, make them so no one can enter the area. The corrupted chunks are only going to get more and more frequent however.
 
 
 Theres a chance we will still be keeping the world, but no promises. If we move to Vanilla Forge, there will be next to no crashes and bugs, and the server will run overall better.
