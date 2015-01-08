@@ -7,9 +7,9 @@ So what's the plan? - This is where you guys come in (if anyone reads this page)
 
 1. So the reason the server is crashing is because its running MCPC+. MCPC+ allows minecraft to run mods and plugins - plugins help the server run nicely on big multiplayer, so like the /spawn /home /tpa ect. are all plugins. Oh and the protecting land too. So the server will work smoothly if we move to Vanilla Forge, which is the same as the server you've been playing on, but without the plugins. So we could move to that.
 
-1a. As of option 1, if we move to Vanilla Forge, how will we go about it? Do we open one big server and expect everyone not to grief?
+1. A. As of option 1, if we move to Vanilla Forge, how will we go about it? Do we open one big server and expect everyone not to grief?
 
-1b. Open 2 servers, one donator only, one not.
+1. B. Open 2 servers, one donator only, one not.
 
 As of this point we are still looking for a kind of mod that will act as a land claiming system. No luck so far. But land claiming is the most important part of this whole mishap.
 
