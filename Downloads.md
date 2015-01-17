@@ -14,7 +14,7 @@ Please do not ask for help running servers. Theres so much that can go wrong tha
 
 Download Here - Juassic Future *5.1.1 (LU 13th December)(Pass- EGKKK3FTY0)
 
-Download Here - [Middle-Earth RPG](http://www.mediafire.com/download/bcpg6c0qba93zsn/MESF-1.3.1.rar) *3.1.2 (LU 14th January)(Pass- EGKKK3FTY0)
+Download Here - [Middle-Earth RPG](www.mediafire.com/download/bcpg6c0qba93zsn/MESF-1.3.1.rar) *3.1.2 (LU 14th January)(Pass- EGKKK3FTY0)
 
 Older version
 (none yet)
